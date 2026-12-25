@@ -1,0 +1,24 @@
+# Landing configuration in the flare: lowest point of the main-gear tyres 3.0 m above a moving ground plane
+vram_mb = 160
+re_target = 100000
+flowthroughs = 2.4
+settle = 1.6
+video_s = 0.1
+zoom_top = 1.2
+zoom_3q = 1.35
+zoom_wide = 0.95
+snap_n = 4
+snap_ft = 0.2
+slice_y_m = 16.0
+views = top,wide,nacelle,rear,front,side,slat
+alpha_deg = 8.0
+ground_m = 3.0
+box_z = 0.6661
+out_dir = output/film_case/
+part = geometry/wingbody.stl|0|1
+part = geometry/slat_ib.stl|1|1
+part = geometry/slat_ob.stl|1|1
+part = geometry/flap_ib.stl|2|1
+part = geometry/flap_ob.stl|3|1
+part = geometry/gear_main.stl|3|1
+part = geometry/gear_nose.stl|1|0

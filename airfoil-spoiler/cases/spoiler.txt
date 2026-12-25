@@ -1,0 +1,16 @@
+chord = 300
+re = 40000
+span_c = 0.25
+up_c = 1.25
+down_c = 2.75
+height_c = 1.75
+settle_ct = 4
+open_ct = 1
+hold_ct = 6
+theta_max_deg = 45
+snap_n = 200
+snap_from_ct = 3.5
+force_every = 20
+max_seconds = 21600
+out_dir = output/spoiler/
+noise = 0.02

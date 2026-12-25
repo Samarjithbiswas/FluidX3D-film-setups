@@ -1,0 +1,9 @@
+alpha_deg=8.0
+vram_mb=2000
+re_target=100000
+flowthroughs=1.75
+settle=1.7
+video_s=0.2
+zoom_top=1.20
+zoom_3q=1.35
+zoom_wide=0.95

@@ -1,0 +1,23 @@
+# Landing: NASA reference landing setting (slats 30, flaps 40 inboard / 37 outboard), gear down
+nx = 509
+re_target = 100000
+settle = 1.6
+mean_every = 40
+force_every = 100
+s_ref = 383.69
+flowthroughs = 2.6
+snap_n = 72
+snap_ft = 1.0
+inst_n = 4
+max_seconds = 4200
+q_level = 6.939e-05
+box_z = 0.3333333333333333
+alpha_deg = 8.0
+out_dir = output/landing/
+part = geometry/wingbody.stl|0|1
+part = geometry/slat_ib.stl|1|1
+part = geometry/slat_ob.stl|1|1
+part = geometry/flap_ib.stl|2|1
+part = geometry/flap_ob.stl|3|1
+part = geometry/gear_main.stl|3|1
+part = geometry/gear_nose.stl|1|0
